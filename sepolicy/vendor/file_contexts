@@ -1,0 +1,4 @@
+# OnePlus Turbo 6X (pys110 / MT6878) vendor file_contexts additions
+/dev/block/platform/soc/112b0000\.ufshci/by-name/oplusreserve2    u:object_r:mnt_vendor_file:s0
+/mnt/vendor/oplusreserve(/.*)?                                      u:object_r:mnt_vendor_file:s0
+/odm/bin/hw/vendor\.oplus\.hardware\..*                          u:object_r:hal_default_exec:s0

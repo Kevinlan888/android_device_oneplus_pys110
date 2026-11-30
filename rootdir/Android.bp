@@ -1,0 +1,19 @@
+prebuilt_etc {
+    name: "fstab.mt6878",
+    src: "etc/fstab.mt6878",
+    vendor: true,
+    vendor_ramdisk_available: true,
+}
+
+prebuilt_etc {
+    name: "fstab.enableswap",
+    src: "etc/fstab.enableswap",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.recovery.mt6878.rc",
+    src: "etc/init.recovery.mt6878.rc",
+    sub_dir: "init",
+    recovery: true,
+}

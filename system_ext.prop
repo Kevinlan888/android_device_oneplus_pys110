@@ -1,0 +1,3 @@
+# System_ext properties for OnePlus Turbo 6X (pys110)
+persist.sys.fuse.passthrough.enable=true
+ro.control_privapp_permissions=enforce

@@ -1,0 +1,26 @@
+# OnePlus Turbo 6X (PYS110 / OP68F7L1 / prjname 26871) ODM Properties
+ro.soc.manufacturer=Mediatek
+ro.soc.model=MT6878
+ro.build.device_family=OPMT6878
+ro.product.hw=26871
+ro.separate.soft=26871
+ro.netflix.bsp_rev=MT6878-38373-1
+ro.vendor.oplus.market.name=OnePlus Turbo 6X
+ro.vendor.oplus.market.enname=OnePlus Turbo 6X
+ro.vendor.product.oem=PYS110
+ro.vendor.product.device.oem=OP68F7
+
+# 64-bit only userspace
+ro.zygote=zygote64
+ro.vendor.product.cpu.abilist=arm64-v8a
+ro.vendor.product.cpu.abilist32=
+
+# Display / Sensors
+ro.vendor.mtk_aod_support=1
+ro.vendor.oplus_aod_support=1
+ro.vendor.oplus.sensor.report_brightness=true
+ro.vendor.oplus.sensor.high_pwm_rgb=true
+ro.vendor.oplus.sensor.use_blank_mode=true
+vendor.display.mtk_apollo_hwc_part_disable=1
+vendor.debug.sf.dynamic_duration.switch=1
+vendor.manualbrightness_ltm_disable=1

@@ -1,0 +1,3 @@
+# OnePlus Turbo 6X (pys110) vendor property_contexts additions
+ro.vendor.oplus.        u:object_r:vendor_default_prop:s0
+persist.vendor.oplus.   u:object_r:vendor_default_prop:s0

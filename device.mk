@@ -1,0 +1,91 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# Copyright (C) 2026 RisingOS Revived
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Shipping API level
+# Stock my_manifest reports first_api_level=36 while MGVI vendor is Android 14 (target-level 8 / VNDK 34)
+PRODUCT_SHIPPING_API_LEVEL := 34
+
+# Virtual A/B
+$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
+PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := lz4
+PRODUCT_VIRTUAL_AB_COW_VERSION := 2
+
+# Dynamic Partitions
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+PRODUCT_BUILD_SUPER_PARTITION := false
+
+# A/B Updater
+AB_OTA_POSTINSTALL_CONFIG += \
+    RUN_POSTINSTALL_system=true \
+    POSTINSTALL_PATH_system=system/bin/otapreopt_script \
+    FILESYSTEM_TYPE_system=erofs \
+    POSTINSTALL_OPTIONAL_system=true
+
+AB_OTA_POSTINSTALL_CONFIG += \
+    RUN_POSTINSTALL_vendor=true \
+    POSTINSTALL_PATH_vendor=bin/checkpoint_gc \
+    FILESYSTEM_TYPE_vendor=erofs \
+    POSTINSTALL_OPTIONAL_vendor=true
+
+PRODUCT_PACKAGES += \
+    otapreopt_script \
+    update_engine \
+    update_engine_sideload \
+    update_verifier
+
+# Boot Control HAL (prebuilt MTK AIDL boot HAL is in vendor; include AOSP fastbootd/recovery tools)
+PRODUCT_PACKAGES += \
+    android.hardware.boot-service.default_recovery \
+    fastbootd
+
+# Display / Graphics
+PRODUCT_AAPT_CONFIG := normal
+PRODUCT_AAPT_PREF_CONFIG := xxhdpi
+
+# Audio
+PRODUCT_PACKAGES += \
+    android.hardware.audio.service \
+    audio.r_submix.default \
+    audio.usb.default \
+    audio.bluetooth.default
+
+# Bluetooth
+PRODUCT_PACKAGES += \
+    android.hardware.bluetooth.audio-impl
+
+# Health (recovery)
+PRODUCT_PACKAGES += \
+    android.hardware.health-service.example_recovery
+
+# MediaTek / Oplus Init & Rootdir
+PRODUCT_PACKAGES += \
+    fstab.mt6878 \
+    fstab.enableswap \
+    init.recovery.mt6878.rc
+
+# NFC (TMS THN31 AIDL HAL in odm)
+PRODUCT_PACKAGES += \
+    com.android.nfc_extras \
+    Tag
+
+# Overlays (RRO)
+PRODUCT_PACKAGES += \
+    OnePlusPys110FrameworksOverlay \
+    OnePlusPys110SystemUIOverlay
+
+# Power / Thermal / Sensors / Vibrator / Biometrics
+# Provided by prebuilt MTK/Oplus AIDL HALs in vendor/odm
+
+# Soong namespaces
+PRODUCT_SOONG_NAMESPACES += \
+    $(LOCAL_PATH) \
+    hardware/mediatek \
+    hardware/oplus
+
+# Inherit proprietary vendor tree
+$(call inherit-product, vendor/oneplus/pys110/pys110-vendor.mk)

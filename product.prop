@@ -1,0 +1,7 @@
+# Product properties for OnePlus Turbo 6X (pys110)
+ro.sf.lcd_density=480
+ro.com.google.clientidbase=android-oneplus
+ro.surface_flinger.has_wide_color_display=false
+persist.bluetooth.dualconnection.supported=true
+persist.vendor.bluetooth.3rd.lhdcv5.support=true
+persist.vendor.bluetooth.3rd.lhdcv3.support=true
