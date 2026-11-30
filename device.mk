@@ -87,5 +87,14 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek \
     hardware/oplus
 
+# MediaTek IMS (VoLTE / VoNR / VoWiFi / ViLTE)
+# Stock ColorOS ImsService.apk hard-depends on com.oplus.* private classes,
+# so we inherit the clean AOSP-compatible vendor/mediatek/ims package when present.
+$(call inherit-product-if-exists, vendor/mediatek/ims/ims.mk)
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-mtkims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-mtkims.xml \
+    $(LOCAL_PATH)/configs/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml
+
 # Inherit proprietary vendor tree
 $(call inherit-product, vendor/oneplus/pys110/pys110-vendor.mk)

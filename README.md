@@ -28,6 +28,7 @@ Generated from stock firmware **ColorOS `PYS110_16.0.5.1307(CN01) A.51`** (`OneP
    - `hardware/mediatek`
    - `hardware/oplus`
    - `device/mediatek/sepolicy_vndr`
+   - `vendor/mediatek/ims` *(for VoLTE / VoNR / VoWiFi — stock ColorOS `ImsService.apk` depends on `com.oplus.*` private framework classes and cannot be used directly on AOSP/RisingOS)*
 
 3. Build RisingOS Revived:
    ```bash

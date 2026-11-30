@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Extracted from stock system_ext/etc/sysconfig/com.mediatek.ims.config.xml -->
+<config>
+    <allow-ignore-location-settings package="com.mediatek.ims" attributionTag="*" />
+</config>

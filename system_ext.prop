@@ -1,3 +1,9 @@
 # System_ext properties for OnePlus Turbo 6X (pys110)
 persist.sys.fuse.passthrough.enable=true
 ro.control_privapp_permissions=enforce
+
+# MediaTek IMS / VoLTE / VoWiFi / ViLTE overrides
+persist.dbg.ims_volte_enable=1
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1

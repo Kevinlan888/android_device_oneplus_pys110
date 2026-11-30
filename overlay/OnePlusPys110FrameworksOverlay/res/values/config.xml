@@ -25,12 +25,17 @@
     <integer name="config_defaultPeakRefreshRate">120</integer>
     <integer name="config_defaultRefreshRate">60</integer>
 
-    <!-- IMS / VoLTE / VoWiFi / ViLTE -->
+    <!-- IMS / VoLTE / VoNR / VoWiFi / ViLTE (MediaTek IMS) -->
+    <bool name="config_dynamic_bind_ims">true</bool>
+    <string translatable="false" name="config_ims_mmtel_package">com.mediatek.ims</string>
+    <string translatable="false" name="config_ims_rcs_package">com.mediatek.ims</string>
+    <string translatable="false" name="config_ims_package_override_string">com.mediatek.ims</string>
     <bool name="config_device_volte_available">true</bool>
     <bool name="config_device_vt_available">true</bool>
     <bool name="config_device_wfc_ims_available">true</bool>
     <bool name="config_carrier_volte_available">true</bool>
     <bool name="config_carrier_wfc_ims_available">true</bool>
+    <integer name="config_volte_replacement_rat">6</integer>
 
     <!-- Wi-Fi / Tethering -->
     <bool name="config_wifi_dual_band_support">true</bool>
