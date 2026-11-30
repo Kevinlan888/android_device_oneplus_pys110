@@ -32,6 +32,10 @@ TARGET_SUPPORTS_QUICK_TAP := true
 TARGET_USES_AOSP_RECOVERY := true
 WITH_GMS := false
 
+# Allow prebuilt APKs with mismatched uses-library declarations & keep adb root on userdebug
+PRODUCT_BROKEN_VERIFY_USES_LIBRARIES := true
+PRODUCT_NOT_DEBUGGABLE_IN_USERDEBUG :=
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="PYS110-user 16 UKQ1.231108.001 B.11f35db_1527e1e_1385a13 release-keys" \
     BuildFingerprint=OnePlus/PYS110/OP68F7L1:16/UKQ1.231108.001/B.11f35db_1527e1e_1385a13:user/release-keys \

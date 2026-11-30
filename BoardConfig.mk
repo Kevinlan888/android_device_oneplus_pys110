@@ -169,7 +169,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
 BOARD_VNDK_VERSION := current
 
 # SELinux
+ifneq ($(wildcard device/mediatek/sepolicy_vndr/SEPolicy.mk),)
 include device/mediatek/sepolicy_vndr/SEPolicy.mk
+endif
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/public

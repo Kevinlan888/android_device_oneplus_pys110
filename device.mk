@@ -83,9 +83,7 @@ PRODUCT_PACKAGES += \
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH) \
-    hardware/mediatek \
-    hardware/oplus
+    $(LOCAL_PATH)
 
 # MediaTek IMS (VoLTE / VoNR / VoWiFi / ViLTE)
 # Stock ColorOS ImsService.apk hard-depends on com.oplus.* private classes,
