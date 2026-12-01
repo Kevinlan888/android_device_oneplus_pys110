@@ -76,10 +76,14 @@ PRODUCT_PACKAGES += \
 # Overlays (RRO)
 PRODUCT_PACKAGES += \
     OnePlusPys110FrameworksOverlay \
+    OnePlusPys110SettingsOverlay \
     OnePlusPys110SystemUIOverlay
 
 # Power / Thermal / Sensors / Vibrator / Biometrics
-# Provided by prebuilt MTK/Oplus AIDL HALs in vendor/odm
+# Provided by prebuilt MTK/Oplus AIDL HALs in vendor/odm.
+# ColorOS declares fingerprint support in my_product, which AOSP does not read.
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.fingerprint.xml
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
