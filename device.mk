@@ -79,6 +79,10 @@ PRODUCT_PACKAGES += \
     OnePlusPys110SettingsOverlay \
     OnePlusPys110SystemUIOverlay
 
+# OPlus charger HAL bypass-charging control (QS tile + policy)
+PRODUCT_PACKAGES += \
+    OplusBypassCharge
+
 # Power / Thermal / Sensors / Vibrator / Biometrics
 # Provided by prebuilt MTK/Oplus AIDL HALs in vendor/odm.
 # ColorOS declares fingerprint support in my_product, which AOSP does not read.
