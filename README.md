@@ -1,6 +1,6 @@
 # RisingOS Revived Device Tree for OnePlus Turbo 6X (`pys110`)
 
-Generated from stock firmware **ColorOS `PYS110_16.0.5.1307(CN01) A.51`** (`OnePlus/PYS110/OP68F7L1:16/UKQ1.231108.001/B.11f35db_1527e1e_1385a13:user/release-keys`).
+Generated from stock firmware **ColorOS `PYS110_17.0.1.210(CN01)`** (`OnePlus/PYS110/OP68F7L1:17/UKQ1.231108.001/B.4219232-1b07f25-1ae59fc:user/release-keys`).
 
 ## Device Specifications
 
@@ -9,8 +9,8 @@ Generated from stock firmware **ColorOS `PYS110_16.0.5.1307(CN01) A.51`** (`OneP
 | **Model / Codename** | OnePlus Turbo 6X (`PYS110` / internal `OP68F7L1`, board `RM6878`, project `26871`) |
 | **SoC** | MediaTek Dimensity 7360 (`MT6878` / `MT6878_7360_SUPER`) |
 | **Userspace ABI** | 64-bit only (`arm64-v8a`, `zygote64`) |
-| **Kernel** | Prebuilt GKI `6.1.157-android14-11-o-g9f3e0d04f8d6` (Boot Header v4, `init_boot` + `vendor_boot` + `dtbo`) |
-| **Stock Android / Vendor** | Android 16 (SDK 36) System / Android 14 (VNDK 34, VINTF target-level 8) MGVI Vendor |
+| **Kernel** | Prebuilt GKI `6.1.172-android14-11-o-gf87ad508a2ff` (Boot Header v4, `init_boot` + `vendor_boot` + `dtbo`) |
+| **Stock Android / Vendor** | Android 17 (SDK 37) System / Android 14 (VNDK 34, VINTF target-level 8) MGVI Vendor |
 | **Display** | 6.72" 1080x2400 @ 480 dpi, 120 Hz, AOD, center punch-hole |
 | **Battery** | 7000 mAh |
 | **Connectivity / Peripherals** | Dual-SIM 5G DSDS, MediaTek Wi-Fi/BT/GNSS (`conninfra_mt6653`), TMS `THN31` NFC + eSE, Trustonic TEE |

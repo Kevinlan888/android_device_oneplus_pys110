@@ -349,7 +349,7 @@
     </hal>
     <hal format="aidl" optional="true">
         <name>vendor.oplus.hardware.charger</name>
-        <version>11</version>
+        <version>12</version>
         <interface>
             <name>ICharger</name>
             <instance>default</instance>
@@ -436,7 +436,7 @@
     </hal>
     <hal format="aidl" optional="true">
         <name>vendor.oplus.hardware.nfc</name>
-        <version>2</version>
+        <version>3</version>
         <interface>
             <name>IOplusNfc</name>
             <instance>default</instance>
@@ -455,6 +455,14 @@
         <version>3</version>
         <interface>
             <name>IOplusLogCore</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="aidl" optional="true">
+        <name>vendor.oplus.hardware.olck_ca</name>
+        <version>1</version>
+        <interface>
+            <name>IOlckCa</name>
             <instance>default</instance>
         </interface>
     </hal>

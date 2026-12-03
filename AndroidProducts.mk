@@ -9,6 +9,6 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_pys110.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_pys110-bp4a-user \
-    lineage_pys110-bp4a-userdebug \
-    lineage_pys110-bp4a-eng
+    lineage_pys110-cp2a-user \
+    lineage_pys110-cp2a-userdebug \
+    lineage_pys110-cp2a-eng

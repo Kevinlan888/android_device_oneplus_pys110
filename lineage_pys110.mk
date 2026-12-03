@@ -37,8 +37,8 @@ PRODUCT_BROKEN_VERIFY_USES_LIBRARIES := true
 PRODUCT_NOT_DEBUGGABLE_IN_USERDEBUG :=
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="PYS110-user 16 UKQ1.231108.001 B.11f35db_1527e1e_1385a13 release-keys" \
-    BuildFingerprint=OnePlus/PYS110/OP68F7L1:16/UKQ1.231108.001/B.11f35db_1527e1e_1385a13:user/release-keys \
+    BuildDesc="PYS110-user 17 UKQ1.231108.001 B.4219232-1b07f25-1ae59fc release-keys" \
+    BuildFingerprint=OnePlus/PYS110/OP68F7L1:17/UKQ1.231108.001/B.4219232-1b07f25-1ae59fc:user/release-keys \
     DeviceName=OP68F7L1 \
     DeviceProduct=PYS110 \
     SystemDevice=OP68F7L1 \
