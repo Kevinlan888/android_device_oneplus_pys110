@@ -102,5 +102,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/privapp-permissions-mtkims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-mtkims.xml \
     $(LOCAL_PATH)/configs/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml
 
+# Pace ccci_mdinit during MD1 bootup to prevent MRS/USIME NULL memcpy MPU_NOT_ALLOW race
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/init.pys110_modem.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.pys110_modem.rc \
+    $(LOCAL_PATH)/scripts/pys110_modem_pace.sh:$(TARGET_COPY_OUT_SYSTEM_EXT)/bin/pys110_modem_pace.sh
+
 # Inherit proprietary vendor tree
 $(call inherit-product, vendor/oneplus/pys110/pys110-vendor.mk)
